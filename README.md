@@ -1,4 +1,4 @@
-# Sunsets, Noodles, and Knees at 30
+# Terrible Storage Management
 
 [![make.fun](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 [![rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/rangga-jakti/being-human-review-one-line/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/leaderboard)
@@ -6,7 +6,7 @@
 
 A one-line product review of being human, written by a small Python program.
 
-> Five stars for sunsets and noodles, minus three because my knees autoplay sound effects at 30 and there is no mute button: ★★☆☆☆
+> Terrible storage management: my brain deletes a 6-digit bank code in 4 seconds while permanently caching a 2008 Chili's jingle: ★★☆☆☆
 
 ## Run
 
